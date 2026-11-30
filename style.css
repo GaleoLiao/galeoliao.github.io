@@ -236,11 +236,11 @@ footer { padding-block: 1.5rem; }
   font-size: .8rem;
 }
 
-#name {
-  font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", SimHei, sans-serif;
-  font-size: clamp(1.75rem, 3.6vw, 3.25rem);
-  font-weight: 600;
-  line-height: 1.2;
-  letter-spacing: -.025em;
+.portrait { margin: 0; }
+.portrait > img { display: block; width: 100%; height: auto; }
+.portrait-name {
+  display: block;
+  width: clamp(6.3rem, 10vw, 8rem);
+  height: auto;
+  margin: .8rem auto 0;
 }
-.full-name { white-space: nowrap; }
